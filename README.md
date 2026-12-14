@@ -30,24 +30,24 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name: MINTOPRABHU J
+Name: MINTOPRABHU J
 
-education: B.Tech Electronics and Communication Engineering
+Education: B.Tech Electronics and Communication Engineering
 
-institution: CHRIST (Deemed to be University)
+Institution: CHRIST (Deemed to be University)
 
-location: Bengaluru, India
+Location: Bengaluru, India
 
-role: Electronics & Communication Engineering Student
+Role: Electronics & Communication Engineering Student
 
-focus:
+Focus:
   - Embedded Systems
   - Internet of Things (IoT)
   - RF & Microwave Engineering
   - Antenna Design
   - Hardware Development
 
-currently_learning:
+Currently_learning:
   - Advanced Embedded Systems
   - VLSI Fundamentals
   - Wireless Communication
