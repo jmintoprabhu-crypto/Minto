@@ -32,7 +32,7 @@
 ```yaml
 name: MINTOPRABHU J
 
-education: B.E. Electronics and Communication Engineering
+education: B.Tech Electronics and Communication Engineering
 
 institution: CHRIST (Deemed to be University)
 
@@ -160,7 +160,7 @@ Built an ESP32-based automation system to control classroom electrical appliance
 
 ## 🎓 Internship Experience
 
-**AMC-Integrated Antenna Design for 5G Applications**
+**AMC-Integrated Antenna Design for 6G Applications**
 
 - Completed a one-month internship at the college RF Lab.
 - Worked with ANSYS HFSS for antenna design and simulation.
