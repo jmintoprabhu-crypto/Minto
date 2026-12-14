@@ -7,7 +7,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/EDUCATION-B.E.%20Electronics%20%26%20Communication-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EDUCATION-B.Tech.%20Electronics%20%26%20Communication-6D28D9?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FOCUS-Embedded%20Systems%20%26%20IoT-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BASED%20IN-Bengaluru%2C%20India-4C1D95?style=for-the-badge"/>
 
