@@ -50,7 +50,7 @@ Currently_learning:
   - Advanced Embedded Systems
   - VLSI Fundamentals
   - Wireless Communication
-  - PCB Design
+  - Raspberry Pi
 
 mindset: Learn → Build → Experiment → Improve
 ```
@@ -62,6 +62,17 @@ I enjoy building practical electronics projects, working with microcontrollers, 
 My goal is to develop strong technical skills and contribute to real-world engineering projects.
 
 ---
+
+
+## 🎓 Education
+
+| Qualification | Institution | Academic Details |
+|---|---|---|
+| B.Tech - Electronics and Communication Engineering | CHRIST (Deemed to be University), Bengaluru | July 2024 – May 2028 |
+| Class XII | St. Mary's Matric Hr. Sec. School | 67.83% |
+| Class X | St. Mary's Matric Hr. Sec. School | 69.6% |
+
+**Current CGPA:** 7.13 / 10.0
 
 ## ⚡ Tech Stack
 
