@@ -1,15 +1,14 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:006B52,100:00C896&height=230&section=header&text=MINTOPRABHU%20J&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronics%20Engineer%20%7C%20Embedded%20Systems%20%7C%20IoT&descAlignY=60&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=MINTOPRABHU%20J&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronics%20Engineer%20%7C%20Embedded%20Systems%20%7C%20IoT&descAlignY=58&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C896&center=true&vCenter=true&width=650&lines=Building+Embedded+Systems;Exploring+IoT+and+Automation;Designing+RF+and+Microwave+Systems;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Embedded+Systems;Exploring+IoT+and+Automation;Designing+RF+and+Microwave+Systems;Turning+Ideas+Into+Real+Projects" alt="Typing SVG"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/EDUCATION-B.E.%20Electronics%20%26%20Communication-006B52?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-Embedded%20Systems%20%26%20IoT-00A878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BASED%20IN-Bengaluru%2C%20India-101820?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EDUCATION-B.Tech.%20Electronics%20%26%20Communication-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-Embedded%20Systems%20%26%20IoT-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BASED%20IN-Bengaluru%2C%20India-4C1D95?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -30,24 +29,24 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name: MINTOPRABHU J
+Name: MINTOPRABHU J
 
-education: B.E. Electronics and Communication Engineering
+Education: B.Tech Electronics and Communication Engineering
 
-institution: CHRIST (Deemed to be University)
+Institution: CHRIST (Deemed to be University)
 
-location: Bengaluru, India
+Location: Bengaluru, India
 
-role: Electronics & Communication Engineering Student
+Role: Electronics & Communication Engineering Student
 
-focus:
+Focus:
   - Embedded Systems
   - Internet of Things (IoT)
   - RF & Microwave Engineering
   - Antenna Design
   - Hardware Development
 
-currently_learning:
+Currently_learning:
   - Advanced Embedded Systems
   - VLSI Fundamentals
   - Wireless Communication
@@ -102,7 +101,7 @@ My goal is to develop strong technical skills and contribute to real-world engin
 
 ---
 
-## 🧭 My Learning Journey
+## 🚀 My Learning Journey
 
 ```text
 Electronics & Communication Engineering
@@ -130,7 +129,7 @@ Electronics & Communication Engineering
 
 ---
 
-## 🚀 Featured Projects
+## 🔥 Featured Projects
 
 ### 01. AMC-Integrated Antenna Design for 5G Applications
 
@@ -160,7 +159,7 @@ Built an ESP32-based automation system to control classroom electrical appliance
 
 ## 🎓 Internship Experience
 
-**AMC-Integrated Antenna Design for 5G Applications**
+**AMC-Integrated Antenna Design for 6G Applications**
 
 - Completed a one-month internship at the college RF Lab.
 - Worked with ANSYS HFSS for antenna design and simulation.
@@ -207,23 +206,27 @@ career_goals:
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Profile
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jmintoprabhu-crypto&show_icons=true&theme=dark&bg_color=101820&title_color=00C896&icon_color=00C896&text_color=C0C7D1&hide_border=true"/>
+<a href="https://github.com/jmintoprabhu-crypto">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=jmintoprabhu-crypto&show_icons=true&theme=tokyonight&hide_border=true"/>
+</a>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jmintoprabhu-crypto&layout=compact&theme=dark&bg_color=101820&title_color=00C896&text_color=C0C7D1&hide_border=true"/>
+<a href="https://github.com/jmintoprabhu-crypto">
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jmintoprabhu-crypto&layout=compact&theme=tokyonight&hide_border=true"/>
+</a>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jmintoprabhu-crypto&background=101820&ring=00C896&fire=00C896&currStreakLabel=00C896&sideLabels=C0C7D1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jmintoprabhu-crypto&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Always-Learning-006B52?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Always-Building-00A878?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Always-Growing-101820?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Always-Learning-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Always-Building-A855F7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Always-Growing-6D28D9?style=for-the-badge"/>
 
 </div>
 
@@ -251,12 +254,12 @@ career_goals:
 
 <div align="center">
 
-### ✨ Think. Create. Innovate. Repeat.
+### 🚀 Keep Building. Keep Learning. Keep Growing.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00C896&center=true&vCenter=true&width=600&lines=Code+%7C+Learn+%7C+Build+%7C+Grow;One+Project+At+A+Time+%F0%9F%9A%80;Engineering+Ideas+Into+Reality+%E2%9C%A8" alt="Footer Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Code+%7C+Learn+%7C+Build+%7C+Grow;One+Project+At+A+Time+%F0%9F%9A%80;Engineering+Ideas+Into+Reality+%E2%9C%A8" alt="Footer Animation"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:006B52,100:00C896&height=130&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 
 </div>
