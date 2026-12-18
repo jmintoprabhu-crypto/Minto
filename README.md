@@ -142,7 +142,7 @@ Electronics & Communication Engineering
 
 ## 🔥 Featured Projects
 
-### 01. AMC-Integrated Antenna Design for 5G Applications
+### 01. AMC-Integrated Antenna Design for 6G Applications
 
 Designed and simulated a wheel antenna operating at 7.2 GHz using ANSYS HFSS, exploring Artificial Magnetic Conductor (AMC) integration and antenna performance.
 
